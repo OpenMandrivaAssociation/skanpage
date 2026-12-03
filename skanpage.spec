@@ -5,7 +5,7 @@
 
 Name: skanpage
 Version: 26.08.3
-Release: %{?git:0.%{git}.}1
+Release: %{?git:0.%{git}.}2
 %if 0%{?git:1}
 %if 0%{?git:1}
 Source0:	https://invent.kde.org/utilities/skanpage/-/archive/%{gitbranch}/skanpage-%{gitbranchd}.tar.bz2#/skanpage-%{git}.tar.bz2
@@ -20,7 +20,7 @@ Source0:        https://download.kde.org/%{stable}/release-service/%{version}/sr
 %endif
 %endif
 Summary: Utility to scan images and multi-page documents
-URL: https://github.com/skanpage/skanpage
+URL: https://apps.kde.org/skanpage/
 License: GPL
 Group: Utilities
 BuildRequires: cmake(ECM)
