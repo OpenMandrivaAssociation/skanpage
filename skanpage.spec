@@ -61,3 +61,4 @@ Utility to scan images and multi-page documents
 %{_datadir}/icons/hicolor/*/*/skanpage.*
 %{_datadir}/metainfo/org.kde.skanpage.appdata.xml
 %{_datadir}/qlogging-categories6/skanpage.categories
+%{_datadir}/config.kcfg/skanpage_config.kcfg
